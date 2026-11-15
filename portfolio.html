@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+    <title>Hans Lukoji - portfolio website: projecten</title>
+    <script src="css/tailwind.css"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#282828] text-[#EBDBB2]">
+
+    <div class="max-w-6xl mx-auto px-4">
+
+        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
+            <img
+                src="assets/images/logo.svg"
+                alt="persoonlijke logo"
+                class="size-8 object-cover"
+            >
+
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-6">
+                    <li><a href="index.html" aria-current="page" class="block font-semibold">Startpagina</a></li>
+                    <li><a href="portfolio.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold">Projecten</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block font-semibold">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
+            <main class="md:col-span-2">
+                <h1 class="text-2xl font-bold text-[#F2B72D] mb-4 md:text-4xl pb-7">Projecten</h1>
+
+                <section class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+
+                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
+                        <h2 class="font-bold mb-1">Project title</h2>
+                        <p class="text-sm">Project preview text</p>
+                    </article>
+                </section>
+            </main>
+
+            <aside class="p-4 border-l border-[#3A3634] text-center">
+                <img
+                    src="assets/images/profiel_foto.png"
+                    alt="profielfoto v. Hans Lukoji"
+                    width="1200"
+                    height="800"
+                    class="size-34 rounded-full object-cover mx-auto"
+                >
+
+                <p class="font-bold mb-2">Hans Lukoji</p>
+                <p>Student IT</p>
+                <p>BE - Nijlen</p>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>3e laatste repo</p></a>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>2e laatste repo</p></a>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>laatste repo</p></a>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; Copyright 2026</p>
+            <p>hans.lukoji@outlook.com</p>
+        </footer>
+    </div>
+</body>
+</html>

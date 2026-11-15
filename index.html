@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="nl-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+    <title>Hans Lukoji - portfolio website: home</title>
+    <script src="css/tailwind.css"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#282828] text-[#EBDBB2]">
+
+    <div class="max-w-6xl mx-auto px-4">
+
+        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
+            <img
+                src="assets/images/logo.svg"
+                alt="persoonlijke logo"
+                class="size-8 object-cover"
+            >
+
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-6">
+                    <li><a href="index.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold">Startpagina</a></li>
+                    <li><a href="portfolio.html" aria-current="page" class="block font-semibold">Projecten</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block underline-offset-6 font-semibold">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
+            <main class="md:col-span-2">
+                <h1 class="text-3xl font-bold mb-4">Hallo, ik ben <span class="text-[#F2B72D]">Hans Lukoji</span></h1>
+                <p class="max-w-2xl leading-relaxed mb-4">IT-student aan de AP hogeschool met de focus op <span class="text-[#F34632]">systeem- & netwerkbeheer</span>.<br>Hier deel ik projecten die ik heb afgerond, en schrijf ik artikels rond tech.</p>
+
+                <p class="max-w-2xl leading-relaxed mb-4">Persoonlijke intresses:</p>
+                <ul class="pb-6 list-disc ml-4">
+                    <li>Home lab</li>
+                    <li>Netwerken</li>
+                    <li>GNU/Linux</li>
+                    <li>Windows systeembeheer</li>
+                    <li>Cybersecurity</li>
+                    <li>Backend programmeren</li>
+                    <li>Gaming</li>
+                </ul>
+
+                <a href="#" class="bg-[#458588] text-white text-base px-3 py-1 rounded-full">Download mijn cv</a>
+            </main>
+
+            <aside class="p-4 border-l border-[#3A3634] text-center">
+                <img
+                    src="assets/images/profiel_foto.png"
+                    alt="profielfoto v. Hans Lukoji"
+                    width="1200"
+                    height="800"
+                    class="size-34 rounded-full object-cover mx-auto"
+                >
+
+                <p class="font-bold mb-2">Hans Lukoji</p>
+                <p>Student IT</p>
+                <p>BE - Nijlen</p>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>3e laatste repo</p></a>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>2e laatste repo</p></a>
+                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>laatste repo</p></a>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; Copyright 2026</p>
+            <p>hans.lukoji@outlook.com</p>
+        </footer>
+    </div>
+</body>
+</html>
