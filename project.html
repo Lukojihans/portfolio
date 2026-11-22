@@ -23,11 +23,12 @@
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
+
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-6">
-                    <li><a href="index.html">Startpagina</a></li>
-                    <li><a href="portfolio.html">Projecten</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="index.html" aria-current="page" class="block font-semibolad text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li><a href="portfolio.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Projecten</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
                 </ul>
             </nav>
         </header>
@@ -35,8 +36,10 @@
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
             <main class="md:col-span-2">
                 <h1 class="text-2xl font-bold text-[#F2B72D] py-3">Project title</h1>
-                <a href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 1</a>
-                <a href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 2</a>
+                <div class="flex flex-wrap gap-2">
+                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 1</a>
+                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 2</a>
+                </div>
                 <p class="text-[#7E9F93] py-3">14-09-2026</p>
                 <p class="mb-6">Hier komt een beschrijving van het project</p>
                 <a href="portfolio.html" class="text-[#FE8019] underline-offset-4 hover:underline">< terug naar overzicht projecten</a>
