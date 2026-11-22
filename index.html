@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
     <title>Hans Lukoji - portfolio website: home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="css/tailwind.css"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
@@ -24,7 +25,7 @@
             <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-6">
+                <ul class="flex flex-col content-end md:flex-row md:gap-6">
                     <li><a href="index.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold">Startpagina</a></li>
                     <li><a href="portfolio.html" aria-current="page" class="block font-semibold">Projecten</a></li>
                     <li><a href="contact.html" aria-current="page" class="block underline-offset-6 font-semibold">Contact</a></li>
@@ -37,7 +38,7 @@
                 <h1 class="text-3xl font-bold mb-4">Hallo, ik ben <span class="text-[#F2B72D]">Hans Lukoji</span></h1>
                 <p class="max-w-2xl leading-relaxed mb-4">IT-student aan de AP hogeschool met de focus op <span class="text-[#F34632]">systeem- & netwerkbeheer</span>.<br>Hier deel ik projecten die ik heb afgerond, en schrijf ik artikels rond tech.</p>
 
-                <p class="max-w-2xl leading-relaxed mb-4">Persoonlijke intresses:</p>
+                <p class="max-w-2xl font-bold leading-relaxed mb-3">Persoonlijke intresses:</p>
                 <ul class="pb-6 list-disc ml-4">
                     <li>Home lab</li>
                     <li>Netwerken</li>
@@ -48,10 +49,10 @@
                     <li>Gaming</li>
                 </ul>
 
-                <a href="#" class="bg-[#458588] text-white text-base px-3 py-1 rounded-full">Download mijn cv</a>
+                <a href="#" class="bg-[#458588] hover:bg-[#458588] text-white text-base px-3 py-1 rounded-full transition-colors duration-200">Download mijn cv</a>
             </main>
 
-            <aside class="p-4 border-l border-[#3A3634] text-center">
+            <aside class="p-4 text-center">
                 <img
                     src="assets/images/profiel_foto.png"
                     alt="profielfoto v. Hans Lukoji"
@@ -62,10 +63,11 @@
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
                 <p>Student IT</p>
-                <p>BE - Nijlen</p>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>3e laatste repo</p></a>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>2e laatste repo</p></a>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github_icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>laatste repo</p></a>
+                <ul class="pt-2 pl-25 text-left mt-4">
+                    <li>certificaat 1</li>
+                    <li>certificaat 2</li>
+                    <li>certificaat 3</li>
+                </ul>
             </aside>
         </div>
 
