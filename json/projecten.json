@@ -1,0 +1,50 @@
+[
+    {
+        "titel": "Wireguard VPN",
+        "samenvatting": "Wireguard-VPN server opzetten zodat je vanaf afstand toegang kunt krijgen tot je home server",
+        "afbeelding": "assets/images/wireguard-banner.png",
+        "alt": "Project pagina van self-hosted wireguard-VPN",
+        "link": "project-wireguard.html",
+        "tags": ["Homelab", "Networking"]
+    },
+    {
+        "titel": "Self-hosted password manager",
+        "samenvatting": "Vaultwarden-server opzetten zodat je al je wachtwoorden veilig kunt opslaan, beheren en synchroniseren via je eigen self-hosted passwordmanager.",
+        "afbeelding": "assets/images/Vaultwarden-banner.png",
+        "alt": "Project pagina van mijn self-hosted passwordmanager",
+        "link": "project-vaultwarden.html",
+        "tags": ["Homelab", "Networking", "cybersecurity"]
+    },
+    {
+        "titel": "Webwiz netwerk gestructureerd bekabelen",
+        "samenvatting": "Met behulp van Cisco Packet Tracer een gestructureerd & uitbreidbaar netwerk ontwerpen & documenteren voor het fictief bedrijf Webwiz.",
+        "afbeelding": "assets/images/webwiz-projectopdracht-banner.jpg",
+        "alt": "Project pagina van mijn webwiz projectopdracht",
+        "link": "project-webwiz.html",
+        "tags": ["Networking"]
+    },
+    {
+        "titel": "Book review: But How Do It Know? van J. Clark Scott",
+        "samenvatting": "De basisprincipes van computerarchitectuur begrijpen, van logische poorten en processoren tot geheugen en machine-instructies.",
+        "afbeelding": "assets/images/BHDIK-banner.jpg",
+        "alt": "Pagina voor bookreview van 'But How Do It Know?'",
+        "link": "bookreview-BHDIK.html",
+        "tags": ["Computerarchitecture"]
+    },
+    {
+        "titel": "Personal finance manager app",
+        "samenvatting": "Een app dat mij een totaal beeld geeft over mijn persoonlijke financiën",
+        "afbeelding": "assets/images/personal-finance-banner.jpg",
+        "alt": "Pagina waarin ik uitleg geeft over mijn zelf gemaakte personal finance app",
+        "link": "",
+        "tags": ["Python", "HTML", "CSS"]
+    },
+    {
+        "titel": "AI running coach",
+        "samenvatting": "Via de Garmin API een persoonlijke hardloopcoach die mijn trainingen analyseert, evoluties bijhoudt en suggesties doet voor toekomstige trainingen.",
+        "afbeelding": "assets/images/running-coach-banner.jpg",
+        "alt": "Pagina waarin ik uitleg hoe ik de Garmin API heb gebruikt om een AI running coach te maken",
+        "link": "project-AI-running-coach-with-Garmin-API.html",
+        "tags": ["Javascript"]
+    }
+]

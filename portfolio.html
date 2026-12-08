@@ -5,29 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
     <title>Hans Lukoji - portfolio website: projecten</title>
-    <script src="css/tailwind.css"></script>
+    <script src="js/projecten.js" defer></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[#282828] text-[#EBDBB2]">
+<body>
 
     <div class="max-w-6xl mx-auto px-4">
 
         <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img
-                src="assets/images/logo.svg"
-                alt="persoonlijke logo"
-                class="size-8 object-cover"
-            >
+            <img src="assets/images/persoonlijke-logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-6">
-                    <li><a href="index.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
-                    <li><a href="portfolio.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Projecten</a></li>
-                    <li><a href="contact.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
+                <ul class="flex flex-col content-end md:flex-row md:gap-6">
+                    <li><a href="index.html" aria-current="page" class="block text-[#A89984] hover:text-[#EBDBB2] font-semibold hover:text-[#EBDBB2] underline-offset-6">Startpagina</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Portfolio</a>
+                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-[#282828] border border-[#EBDBB2] p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-wireguard.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Wireguard-VPN</a></li>
+                            <li><a href="project-vaultwarden.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Vaultwarden</a></li>
+                            <li><a href="project-webwiz.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Webwiz-projectopdracht</a></li>
+                            <li><a href="bookreview-BHDIK.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">But How Does It Know</a></li>
+                            <li><a href="project-AI-running-coach-with-Garmin-API.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">AI running coach</a></li>
+                            <li><a href="project-personal-finance-app.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Personal finance manager app</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
                 </ul>
             </nav>
         </header>
@@ -35,67 +41,30 @@
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
             <main class="md:col-span-2">
                 <h1 class="text-2xl font-bold text-[#F2B72D] mb-4 md:text-4xl pb-7">Projecten</h1>
+                <p id="melding" role="status" class="text-[#A89984]">Projecten laden...</p>
+                <section id="lijst" class="grid grid-cols-1 gap-4 sm:grid-cols-2"></section>
 
-                <section class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
+                <template id="sjabloon">
+                    <article class="bg-[#3C3C3C] rounded-lg overflow-hidden">  
+                        <img data-veld="afbeelding" src="assets/images/wireguard-banner.png" alt="" class="h-40 w-full object-cover">
+                        <div class="p-4">
+                            <h2 data-veld="titel" class="text-lg font-bold"></h2>
+                            <p data-veld="samenvatting" class="mt-2 text-[#A89984]"></p>
+                            <ul data-veld="tags" class="mt-3 flex flex-wrap gap-2"></ul>
+                            <a data-veld="link" href="#" class="mt-2 inline-block text-[#F2B72D] underline-offset-4 hover:underline"></a>
+                        </div>
                     </article>
+                </template>
 
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
-                    </article>
-
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
-                    </article>
-
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
-                    </article>
-
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
-                    </article>
-
-                    <article class="bg-[#3C3C3C] p-4 rounded-lg">
-                        <h2 class="font-bold mb-1">Project title</h2>
-                        <p class="text-sm">Project preview text</p>
-                    </article>
-                </section>
             </main>
 
             <aside class="p-4 text-center">
-                <img
-                    src="assets/images/profiel_foto.png"
-                    alt="profielfoto v. Hans Lukoji"
-                    width="1200"
-                    height="800"
-                    class="size-34 rounded-full object-cover mx-auto"
-                >
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
-                <p class="mb-4">Student IT</p>
-                <ul class="w-fit mx-auto text-left mt-3">
-                    <li><a href="#" class="flex justify-items-start mt-2">
-                        <img src="assets/images/github-white-icon.svg" alt="github icon"
-                            class="size-6 object-cover mr-2"><p>3e laatste repo</p>
-                    </a></li>
+                <p class="mb-3">Student IT</p>
+                <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Lukojihans&layout=pie&langs_count=4&theme=gruvbox&border_color=A89984" alt="Grafiek van mijn meest gebruikte programmeertalen" class="mx-auto mx-w-full">
 
-                    <li><a href="#" class="flex justify-items-start mt-2">
-                        <img src="assets/images/github-white-icon.svg" alt="github icon"
-                            class="size-6 object-cover mr-2"><p>2e laatste repo</p>
-                    </a></li>
-
-                    <li><a href="#" class="flex justify-items-start mt-2">
-                        <img src="assets/images/github-white-icon.svg" alt="github icon"
-                        class="size-6 object-cover mr-2"><p>laatste repo</p>
-                    </a></li>
-                </ul>
             </aside>
         </div>
 

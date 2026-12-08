@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+    <title>Hans Lukoji - portfolio website: Webwiz projectopdracht</title>
+    <script src="css/tailwind.css"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="max-w-6xl mx-auto px-4">
+        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
+            <img src="assets/images/logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
+
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+
+
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-6">
+                    <li><a href="index.html" class="block font-semibolad text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li><a href="portfolio.html" aria-current="page" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Projecten</a></li>
+                    <li><a href="contact.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
+            <main class="md:col-span-2">
+                <h1 class="text-2xl font-bold text-[#F2B72D] py-3">Gestructureerd bekabelen: Webwiz netwerk opbouwen</h1>
+
+                <p class="text-[#7E9F93] py-3">14-09-2026</p>
+                <img src="assets/images/Under-Construction-banner.JPG" alt="under construction">
+                <p class="mb-6">Hier komt een beschrijving van het project</p>
+                
+                <a href="portfolio.html" class="text-[#F3B72D] underline-offset-4 hover:underline">< Terug naar overzicht projecten</a>
+            </main>
+
+            <aside class="p-4 text-center">
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto">
+
+                <p class="font-bold mb-2">Hans Lukoji</p>
+
+                <p>Student IT</p>
+
+                <ul>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                </ul>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; Copyright 2026</p>
+            <p>hans.lukoji@outlook.com</p>
+        </footer>
+    </div>
+</body>
+</html>

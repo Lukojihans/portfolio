@@ -4,21 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <title>Hans Lukoji - portfolio website: project1</title>
+    <title>Hans Lukoji - portfolio website: But How Do It Know bookreview</title>
     <script src="css/tailwind.css"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[#282828] text-[#EBDBB2]">
-
+<body>
     <div class="max-w-6xl mx-auto px-4">
-
         <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img
-                src="assets/images/logo.svg"
-                alt="persoonlijke logo"
-                class="size-8 object-cover"
-            >
+            <img src="assets/images/logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
@@ -26,39 +20,37 @@
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-6">
-                    <li><a href="index.html" aria-current="page" class="block font-semibolad text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li><a href="index.html" class="block font-semibolad text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
                     <li><a href="portfolio.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Projecten</a></li>
-                    <li><a href="contact.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
+                    <li><a href="contact.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
             <main class="md:col-span-2">
-                <h1 class="text-2xl font-bold text-[#F2B72D] py-3">Project title</h1>
+                <h1 class="text-2xl font-bold text-[#F2B72D] py-3">Bookreview: But How Do It Know van J. Clark Scott</h1>
                 <div class="flex flex-wrap gap-2">
-                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 1</a>
-                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full transition-colors duration-200"> <em class="text-[#FE8019]">#</em> tag 2</a>
+                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full"> <em class="text-[#FE8019]">#</em> tag 1</a>
+                    <p href="portfolio.html" class="border border-[#EBDBB2] text-base px-3 py-1 rounded-full"> <em class="text-[#FE8019]">#</em> tag 2</a>
                 </div>
                 <p class="text-[#7E9F93] py-3">14-09-2026</p>
                 <p class="mb-6">Hier komt een beschrijving van het project</p>
-                <a href="portfolio.html" class="text-[#FE8019] underline-offset-4 hover:underline">< terug naar overzicht projecten</a>
+                <a href="portfolio.html" class="text-[#F3B72D] underline-offset-4 hover:underline">< Terug naar overzicht projecten</a>
             </main>
 
             <aside class="p-4 text-center">
-                <img
-                    src="assets/images/profiel_foto.png"
-                    alt="profielfoto v. Hans Lukoji"
-                    width="1200"
-                    height="800"
-                    class="size-34 rounded-full object-cover mx-auto"
-                >
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
+
                 <p>Student IT</p>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>3e laatste repo</p></a>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>2e laatste repo</p></a>
-                <a href="#" class="flex justify-items-start mt-4"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover mr-2 ml-20"> <p>laatste repo</p></a>
+
+                <ul>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                    <li class="w-fit mx-auto text-left mt-3"><a href="#" class="flex items-center gap-2 mt-2"><img src="assets/images/github-white-icon.svg" alt="github icon" class="size-6 object-cover"> <p>github repo</p></a></li>
+                </ul>
             </aside>
         </div>
 

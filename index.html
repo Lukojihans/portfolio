@@ -5,39 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
     <title>Hans Lukoji - portfolio website: home</title>
-    <script src="css/tailwind.css"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[#282828] text-[#EBDBB2]">
-
+<body">
     <div class="max-w-6xl mx-auto px-4">
 
         <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img
-                src="assets/images/logo.svg"
-                alt="persoonlijke logo"
-                class="size-8 object-cover"
-            >
+            <img src="assets/images/persoonlijke-logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col content-end md:flex-row md:gap-6">
-                    <li><a href="index.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Startpagina</a></li>
-                    <li><a href="portfolio.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Projecten</a></li>
-                    <li><a href="contact.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
+                    <li><a href="index.html" aria-current="page" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Portfolio</a>
+                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-[#282828] border border-[#EBDBB2] p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-wireguard.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Wireguard-VPN</a></li>
+                            <li><a href="project-vaultwarden.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Vaultwarden</a></li>
+                            <li><a href="project-webwiz.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Webwiz-projectopdracht</a></li>
+                            <li><a href="bookreview-BHDIK.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">But How Does It Know</a></li>
+                            <li><a href="project-AI-running-coach-with-Garmin-API.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">AI running coach</a></li>
+                            <li><a href="project-personal-finance-app.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Personal finance manager app</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
             <main class="md:col-span-2">
-                <h1 class="text-3xl font-bold mb-4">Hallo, ik ben <span class="text-[#F2B72D]">Hans Lukoji</span></h1>
-                <p class="max-w-2xl leading-relaxed mb-4">IT-student aan de AP hogeschool met de focus op <span class="text-[#F34632]">systeem- & netwerkbeheer</span>.<br>Hier deel ik projecten die ik heb afgerond, en schrijf ik artikels rond tech.</p>
+                <h1 class="text-3xl font-bold mb-4 leading-tight">Hallo, ik ben <span class="text-[#F2B72D]">Hans Lukoji</span></h1>
+                <p class="max-w-2xl leading-relaxed mb-4">IT-student aan de AP hogeschool in Antwerpen met de focus op <span class="text-[#F34632]">systeem- & netwerkbeheer</span>.<br>Hier op deze website deel ik mijn projecten die ik heb afgerond, en schrijf ik artikels over onderwerpen die me bezighouden.</p>
 
-                <p class="max-w-2xl font-bold leading-relaxed mb-3">Persoonlijke intresses:</p>
+                <p class="max-w-2xl font-bold leading-relaxed mb-3">Persoonlijke intresses zijn:</p>
                 <ul class="pb-6 list-disc ml-4">
                     <li>Home lab</li>
                     <li>Netwerken</li>
@@ -48,57 +52,23 @@
                     <li>Gaming</li>
                 </ul>
 
-                <a href="#"
-                    class="
-                        bg-[#458588]
-                        hover:bg-[#458588]
-                        text-white
-                        text-base
-                        px-3
-                        py-1
-                        rounded-full
-                        transition-colors
-                        duration-200">
-                    Download mijn cv
-                </a>
             </main>
 
             <aside class="p-4 text-center">
-                <img src="assets/images/profiel_foto.png"
-                    alt="profielfoto v. Hans Lukoji"
-                    width="1200"
-                    height="800"
-                    class="
-                        size-34
-                        rounded-full
-                        object-cover
-                        mx-auto
-                        mb-2">
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto mb-2">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
-                <p class="mb-4">Student IT</p>
-                <ul class="
-                    w-fit
-                    mx-auto
-                    text-left
-                    mt-3">
+                <p class="mb-2">Student IT</p>
+                <ul class="w-fit mx-auto text-left mb-4">
                     <li>certificaat 1</li>
                     <li>certificaat 2</li>
                     <li>certificaat 3</li>
                 </ul>
+                <a href="#" class="bg-[#458588] text-white font-semibold px-3 py-1 rounded-full underline-offset-4 hover:underline">Bekijk mijn cv</a>
             </aside>
         </div>
 
-        <footer class="flex
-                    flex-col
-                    gap-2
-                    border-t
-                    border-[#3A3634]
-                    py-4
-                    text-sm
-                    sm:flex-row
-                    sm:items-center
-                    sm:justify-between">
+        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
             <p>&copy; Copyright 2026</p>
             <p>hans.lukoji@outlook.com</p>
         </footer>

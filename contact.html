@@ -8,26 +8,35 @@
     <script src="css/tailwind.css"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
 </head>
-<body class="bg-[#282828] text-[#EBDBB2]">
+<body>
 
     <div class="max-w-6xl mx-auto px-4">
 
         <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img
-                src="assets/images/logo.svg"
-                alt="persoonlijke logo"
-                class="size-8 object-cover"
-            >
+            <img src="assets/images/persoonlijke-logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+            <label for="menu-knop" class=" cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row md:gap-6">
-                    <li><a href="index.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
-                    <li><a href="portfolio.html" aria-current="page" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Projecten</a></li>
-                    <li><a href="contact.html" aria-current="page" class="block underline-offset-6 aria-[current=page]:underline aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Contact</a></li>
+                <ul class="flex flex-col content-end md:flex-row md:gap-6">
+                    <li><a href="index.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Portfolio</a>
+                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-[#282828] border border-[#EBDBB2] p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-wireguard.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Wireguard-VPN</a></li>
+                            <li><a href="project-vaultwarden.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Vaultwarden</a></li>
+                            <li><a href="project-webwiz.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Webwiz-projectopdracht</a></li>
+                            <li><a href="bookreview-BHDIK.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">But How Does It Know</a></li>
+                            <li><a href="project-AI-running-coach-with-Garmin-API.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">AI running coach</a></li>
+                            <li><a href="project-personal-finance-app.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Personal finance manager app</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html" aria-current="page" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Contact</a></li>
                 </ul>
             </nav>
         </header>
@@ -56,8 +65,12 @@
                         </div>
 
                         <div class="md:col-span-2">
-                            <label for="vraag" class="block font-medium">Laat hier uw bericht achter</label>
+                            <label for="vraag" class="block font-medium">Laat hieronder uw bericht achter</label>
                             <textarea id="vraag" name="vraag" rows="4" class="mt-1 w-full rounded-lg border border-[#EBDBB2] bg-[#282828] px-3 py-2"></textarea>
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <button type="submit" class="border rounded-lg text-[#282828] px-4 py-2 font-semibold bg-[#EBDBB2] underline-offset-4 hover:underline">Verzenden</button>
                         </div>
                     </form>
                 </div>
@@ -71,26 +84,14 @@
             </main>
 
             <aside class="p-4 text-center">
-                <img
-                    src="assets/images/profiel_foto.png"
-                    alt="profielfoto v. Hans Lukoji"
-                    width="1200"
-                    height="800"
-                    class="size-34 rounded-full object-cover mx-auto"
-                >
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
                 <p>Student IT</p>
                 <p>BE - Nijlen</p>
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d80084.8066668899!2d4.576190332695783!3d51.15180121343872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c1561a938cb1ad%3A0xc54d6ee0e4970e35!2s2560%20Nijlen!5e0!3m2!1snl!2sbe!4v1795305086635!5m2!1snl!2sbe"
-                        width="200"
-                        height="150"
-                        style="border:0;"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        class="rounded-md mt-8 mx-auto">
-                </iframe>
+                
+                <div id="kaart" class="relative z-0 mt-4 h-55 rounded-lg"></div>
+
             </aside>
         </div>
 

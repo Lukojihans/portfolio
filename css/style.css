@@ -1,0 +1,9 @@
+body {
+    background-color: #282828;
+    color: #EBDBB2;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+}
