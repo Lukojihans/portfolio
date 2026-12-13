@@ -4,44 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <title>Hans Lukoji - portfolio website: home</title>
+    <title>Hans Lukoji - homepagina van een student systeem- en netwerkbeheer</title>
+    <meta name="theme-color" content="#D5C4A1">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.png">
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html { color-scheme: light; }
+            html.dark { color-scheme: dark; }
+        }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
-<body">
+<body>
+
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-(--kleur-tekst) focus:px-4 focus:py-2 focus:text-(--kleur-achtergrond) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+        Ga naar de inhoud
+    </a>
+
     <div class="max-w-6xl mx-auto px-4">
 
-        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img src="assets/images/persoonlijke-logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
+        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center border-b border-(--kleur-rand)">
+            <img src="icon.svg" alt="persoonlijke logo" class="size-8 object-cover mr-auto">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--kleur-focus) md:hidden">Menu</label>
 
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="order-last hidden w-full peer-checked:block md:order-none md:block md:w-auto px-5">
                 <ul class="flex flex-col content-end md:flex-row md:gap-6">
-                    <li><a href="index.html" aria-current="page" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li><a href="index.html" aria-current="page" class="block rounded-lg aria-[current=page]:font-bold font-semibold hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Portfolio</a>
-                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-[#282828] border border-[#EBDBB2] p-2 group-hover:block group-focus-within:block">
-                            <li><a href="project-wireguard.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Wireguard-VPN</a></li>
-                            <li><a href="project-vaultwarden.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Vaultwarden</a></li>
-                            <li><a href="project-webwiz.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Webwiz-projectopdracht</a></li>
-                            <li><a href="bookreview-BHDIK.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">But How Does It Know</a></li>
-                            <li><a href="project-AI-running-coach-with-Garmin-API.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">AI running coach</a></li>
-                            <li><a href="project-personal-finance-app.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Personal finance manager app</a></li>
+                        <a href="portfolio.html" class="block rounded-lg font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Portfolio</a>
+                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-(--kleur-achtergrond) border border-(--kleur-tekst) p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-vaultwarden.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Vaultwarden</a></li>
+                            <li><a href="project2.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 2</a></li>
+                            <li><a href="project3.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 3</a></li>
+                            <li><a href="project4.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 4</a></li>
+                            <li><a href="project5.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 5</a></li>
+                            <li><a href="project6.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Contact</a></li>
+                    <li><a href="contact.html" class="block rounded-lg font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop" class="rounded-lg bg-(--kleur-knop) p-2 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+                <img src="assets/images/mode.svg" alt="Wissel tussen lichte en donkere modus" class="size-5">
+            </button>
         </header>
 
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
-            <main class="md:col-span-2">
-                <h1 class="text-3xl font-bold mb-4 leading-tight">Hallo, ik ben <span class="text-[#F2B72D]">Hans Lukoji</span></h1>
-                <p class="max-w-2xl leading-relaxed mb-4">IT-student aan de AP hogeschool in Antwerpen met de focus op <span class="text-[#F34632]">systeem- & netwerkbeheer</span>.<br>Hier op deze website deel ik mijn projecten die ik heb afgerond, en schrijf ik artikels over onderwerpen die me bezighouden.</p>
+            <main id="inhoud" class="md:col-span-2">
+                <h1 class="text-3xl font-bold mb-4 leading-tight">Systeem- & netwerkbeheerder</h1>
+                <p class="max-w-2xl leading-relaxed mb-4">Hallo, ik ben <span class="text-(--kleur-accent) font-semibold">Hans Lukoji</span> IT-student aan de AP hogeschool in Antwerpen met de focus op <span class="text-(--kleur-accent) font-semibold">systeem- & netwerkbeheer</span>. Hier op deze website deel ik mijn projecten die ik heb afgerond, en schrijf ik artikels over onderwerpen die me bezighouden.</p>
 
-                <p class="max-w-2xl font-bold leading-relaxed mb-3">Persoonlijke intresses zijn:</p>
+                <p class="max-w-2xl font-bold leading-relaxed mb-3">Persoonlijke interesses zijn:</p>
                 <ul class="pb-6 list-disc ml-4">
                     <li>Home lab</li>
                     <li>Netwerken</li>
@@ -51,11 +73,13 @@
                     <li>Backend programmeren</li>
                     <li>Gaming</li>
                 </ul>
+                <h2 class="font-bold mb-2">Op zoek naar een stagair?</h2>
+                <p>Ik sta open voor stagemogelijkheden binnen systeem- en netwerkbeheer. Heeft jouw organisatie een plaats beschikbaar? Neem dan contact met me op via het <a href="contact.html" class="text-(--kleur-accent) underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">contactformulier</a>.</p>
 
             </main>
 
             <aside class="p-4 text-center">
-                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto mb-2">
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto mb-2" fetchpriority="high">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
                 <p class="mb-2">Student IT</p>
@@ -64,13 +88,14 @@
                     <li>certificaat 2</li>
                     <li>certificaat 3</li>
                 </ul>
-                <a href="#" class="bg-[#458588] text-white font-semibold px-3 py-1 rounded-full underline-offset-4 hover:underline">Bekijk mijn cv</a>
+
+                <a href="#" class="rounded-lg border bg-(--kleur-knop) px-5 py-2 font-semibold text-(--kleur-achtergrond) underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Bekijk mijn cv</a>
             </aside>
         </div>
 
-        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
-            <p>&copy; Copyright 2026</p>
-            <p>hans.lukoji@outlook.com</p>
+        <footer class="flex flex-col gap-2 border-t border-(--kleur-rand) py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; Copyright <span data-jaar></span> </p>
+            <p>Hans Lukoji</p>
         </footer>
     </div>
 </body>

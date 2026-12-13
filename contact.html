@@ -1,103 +1,125 @@
 <!DOCTYPE html>
-<html lang="nl-be">
+<html lang="nl-BE">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <title>Hans Lukoji - portfolio website: contact</title>
-    <script src="css/tailwind.css"></script>
+    <meta name="description" content="Portfolio van Hans Lukoji, student systeem- en netwerkbeheer aan AP Hogeschool. Gebruik deze pagina om contact met mij op te nemen">
+    <title>Hans Lukoji - contact van een student systeem- en netwerkbeheer</title>
+    <meta name="theme-color" content="#D5C4A1">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script defer src="js/contact-kaart.js"></script>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon.png">
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html { color-scheme: light; }
+            html.dark { color-scheme: dark; }
+        }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
 <body>
 
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-(--kleur-tekst) focus:px-4 focus:py-2 focus:text-(--kleur-achtergrond) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+        Ga naar de inhoud
+    </a>
+
     <div class="max-w-6xl mx-auto px-4">
 
-        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between border-b border-[#3A3634]">
-            <img src="assets/images/persoonlijke-logo.svg" alt="persoonlijke logo" class="size-8 object-cover">
+        <header class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center border-b border-(--kleur-rand)">
+            <img src="icon.svg" alt="persoonlijke logo" class="size-8 object-cover mr-auto">
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class=" cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+            <label for="menu-knop" class="cursor-pointer rounded-lg px-3 py-2 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-(--kleur-focus) md:hidden">Menu</label>
 
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="order-last hidden w-full peer-checked:block md:order-none md:block md:w-auto px-5">
                 <ul class="flex flex-col content-end md:flex-row md:gap-6">
-                    <li><a href="index.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Startpagina</a></li>
+                    <li><a href="index.html" class="block rounded-lg font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block font-semibold text-[#A89984] hover:text-[#EBDBB2]">Portfolio</a>
-                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-[#282828] border border-[#EBDBB2] p-2 group-hover:block group-focus-within:block">
-                            <li><a href="project-wireguard.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Wireguard-VPN</a></li>
-                            <li><a href="project-vaultwarden.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Vaultwarden</a></li>
-                            <li><a href="project-webwiz.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Webwiz-projectopdracht</a></li>
-                            <li><a href="bookreview-BHDIK.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">But How Does It Know</a></li>
-                            <li><a href="project-AI-running-coach-with-Garmin-API.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">AI running coach</a></li>
-                            <li><a href="project-personal-finance-app.html" class="font-semibold text-[#A89984] hover:text-[#EBDBB2]">Personal finance manager app</a></li>
+                        <a href="portfolio.html" class="block rounded-lg font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Portfolio</a>
+                        <ul class="absolute top-full left-0 z-10 hidden min-w-56 rounded-sm bg-(--kleur-achtergrond) border border-(--kleur-tekst) p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-vaultwarden.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Vaultwarden</a></li>
+                            <li><a href="project2.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 2</a></li>
+                            <li><a href="project3.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 3</a></li>
+                            <li><a href="project4.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 4</a></li>
+                            <li><a href="project5.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 5</a></li>
+                            <li><a href="project6.html" class="block rounded-sm font-semibold text-(--kleur-gedempt) hover:text-(--kleur-tekst) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="index.html" aria-current="page" class="block aria-[current=page]:font-bold font-semibold hover:text-[#EBDBB2]">Contact</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block rounded-lg font-semibold hover:text-(--kleur-tekst) aria-[current=page]:font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop" class="rounded-lg bg-(--kleur-knop) p-2 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+                <img src="assets/images/mode.svg" alt="Wissel tussen lichte en donkere modus" class="size-5">
+            </button>
         </header>
 
         <div class="grid grid-cols-1 gap-8 py-8 md:grid-cols-3">
-            <main class="md:col-span-2">
-                <h1 class="text-3xl font-bold text-[#F2B72D] pb-2 mb-6">Contacteer me</h1>
+            <main id="inhoud" class="md:col-span-2">
+                <h1 class="text-3xl font-bold text-(--kleur-accent) pb-2 mb-6">Contacteer me</h1>
                 <h2 class="text-xl font-bold">Ik hoor graag van u!</h2>
                 <p class="my-5">Als u vragen heeft of gewoon even hallo wilt zeggen, kunt u het contactformulier gebruiken.</p>
 
                 <div>
-                    <form form="contact" method="POST" data-netlify="true" class="grid gap-4 md:grid-cols-2">
+                    <form name="contact" method="POST" data-netlify="true" class="grid gap-4 md:grid-cols-2">
                         <div>
-                            <label for="voornaam" class="blockfont-medium">Voornaam</label>
-                            <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required class="mt-1 w-full rounded-lg border border-[#EBDBB2] bg-[#282828] px-3 py-2">
+                            <label for="voornaam" class="block font-medium">Voornaam <span class="text-(--kleur-fout)" aria-hidden="true">*</span></label>
+                            <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required aria-describedby="voornaam-fout"
+                                   class="peer mt-1 w-full rounded-lg border border-(--kleur-tekst) bg-(--kleur-achtergrond) px-3 py-2 user-invalid:border-(--kleur-fout) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+                            <p id="voornaam-fout" class="mt-1 hidden text-sm font-semibold text-(--kleur-fout) peer-user-invalid:block">Vul uw voornaam in.</p>
                         </div>
 
                         <div>
-                            <label for="achternaam" class="blockfont-medium">Achternaam</label>
-                            <input type="text" id="achternaam" name="achternaam" autocomplete="given-name" required class="mt-1 w-full rounded-lg border border-[#EBDBB2] bg-[#282828] px-3 py-2">
+                            <label for="achternaam" class="block font-medium">Achternaam <span class="text-(--kleur-fout)" aria-hidden="true">*</span></label>
+                            <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required aria-describedby="achternaam-fout"
+                                   class="peer mt-1 w-full rounded-lg border border-(--kleur-tekst) bg-(--kleur-achtergrond) px-3 py-2 user-invalid:border-(--kleur-fout) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+                            <p id="achternaam-fout" class="mt-1 hidden text-sm font-semibold text-(--kleur-fout) peer-user-invalid:block">Vul uw achternaam in.</p>
                         </div>
 
                         <div class="md:col-span-2">
-                            <label for="mail" class="block font-medium">E-mail</label>
-                            <input type="email" id="mail" name="mail" autocomplete="email" required class="mt-1 w-full rounded-lg border border-[#EBDBB2] bg-[#282828] px-3 py-2">
+                            <label for="mail" class="block font-medium">E-mail <span class="text-(--kleur-fout)" aria-hidden="true">*</span></label>
+                            <input type="email" id="mail" name="mail" autocomplete="email" required aria-describedby="mail-fout"
+                                   class="peer mt-1 w-full rounded-lg border border-(--kleur-tekst) bg-(--kleur-achtergrond) px-3 py-2 user-invalid:border-(--kleur-fout) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">
+                            <p id="mail-fout" class="mt-1 hidden text-sm font-semibold text-(--kleur-fout) peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
                         </div>
 
                         <div class="md:col-span-2">
                             <label for="vraag" class="block font-medium">Laat hieronder uw bericht achter</label>
-                            <textarea id="vraag" name="vraag" rows="4" class="mt-1 w-full rounded-lg border border-[#EBDBB2] bg-[#282828] px-3 py-2"></textarea>
+                            <textarea id="vraag" name="vraag" rows="4" class="mt-1 w-full rounded-lg border border-(--kleur-tekst) bg-(--kleur-achtergrond) px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)"></textarea>
                         </div>
 
                         <div class="md:col-span-2">
-                            <button type="submit" class="border rounded-lg text-[#282828] px-4 py-2 font-semibold bg-[#EBDBB2] underline-offset-4 hover:underline">Verzenden</button>
+                            <button type="submit" class="rounded-lg border bg-(--kleur-knop) px-5 py-2 font-semibold text-(--kleur-achtergrond) underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)">Verzenden</button>
                         </div>
                     </form>
                 </div>
 
                 <ul class="flex flex-row gap-2 mt-8 justify-center md:justify-start">
-                    <li class="text-xl font-bold"><a href="#" class="flex"><img src="assets/images/linkedin-icon.svg" alt="linkedIn icon" class="size-8 object-cover"><span class="ml-3"></span></a></li>
-                    <li class="text-xl font-bold"><a href="#" class="flex"><img src="assets/images/github-white-icon.svg" alt="Github icon" class="size-8 object-cover"> <span class="ml-3"></span></a></li>
-                    <li class="text-xl font-bold"><a href="#" class="flex"><img src="assets/images/substack-icon.svg" alt="mail icon" class="size-8 object-cover"> <span class="ml-3"></span></a></li>
-                    <li class="text-xl font-bold"><a href="#" class="flex"><img src="assets/images/microsoft-outlook-icon.svg" alt="mail icon" class="size-8 object-cover"> <span class="ml-3"></span></a></li>
+                    <li class="text-xl font-bold"><a href="https://www.linkedin.com/in/hanslukoji/" class="flex rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--kleur-focus)"><img src="assets/images/linkedin-icon.svg" alt="LinkedIn" class="size-8 object-cover"></a></li>
                 </ul>
             </main>
 
             <aside class="p-4 text-center">
-                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto">
+                <img src="assets/images/profiel_foto.png" alt="profielfoto v. Hans Lukoji" width="1200" height="800" class="size-34 rounded-full object-cover mx-auto" fetchpriority="high">
 
                 <p class="font-bold mb-2">Hans Lukoji</p>
                 <p>Student IT</p>
                 <p>BE - Nijlen</p>
-                
-                <div id="kaart" class="relative z-0 mt-4 h-55 rounded-lg"></div>
 
+                <div id="kaart" class="relative z-0 mt-4 h-55 rounded-lg"></div>
             </aside>
         </div>
 
-        <footer class="flex flex-col gap-2 border-t border-[#3A3634] py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
-            <p>&copy; Copyright 2026</p>
-            <p>hans.lukoji@outlook.com</p>
+        <footer class="flex flex-col gap-2 border-t border-(--kleur-rand) py-4 text-sm sm:flex-row sm:items-center sm:justify-between">
+            <p>&copy; Copyright <span data-jaar>2026</span> </p>
+            <p>Hans Lukoji</p>
         </footer>
     </div>
 </body>

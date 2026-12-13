@@ -1,9 +1,38 @@
-body {
-    background-color: #282828;
-    color: #EBDBB2;
+:root {
+    color-scheme: light;
+    --kleur-achtergrond: #D5C4A1;
+    --kleur-kaart: #F2E5BC;
+    --kleur-tekst: #3C3836;
+    --kleur-gedempt: #665C54;
+    --kleur-rand: #D5C4A1;
+    --kleur-accent: #1D2021;
+    --kleur-knop: #665C54;
+    --kleur-focus: #B11A9E;
+    --kleur-fout: #9D0006;
 }
 
-nav {
-    position: sticky;
-    top: 0;
+:root.dark {
+    color-scheme: dark;
+    --kleur-achtergrond: #282828;
+    --kleur-kaart: #3C3C3C;
+    --kleur-tekst: #EBDBB2;
+    --kleur-gedempt: #BDAE93;
+    --kleur-rand: #3A3634;
+    --kleur-accent: #F2B72D;
+    --kleur-knop: #A89984;
+    --kleur-focus: #F126EF;
+    --kleur-fout: #F87171;
+}
+
+body {
+    background-color: var(--kleur-achtergrond);
+    color: var(--kleur-tekst);
+}
+
+button {
+    cursor: pointer;
+}
+
+:root.dark #modus-knop img {
+    filter: invert(1);
 }

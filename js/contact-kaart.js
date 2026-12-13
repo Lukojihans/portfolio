@@ -6,7 +6,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(kaart);
 
 const logo = L.icon({
-  iconUrl: "assets/images/persoonlijke-logo.svg",
+  iconUrl: "icon.svg",
   iconSize: [48, 48],
   iconAnchor: [24, 24],
   popupAnchor: [0, -26]
